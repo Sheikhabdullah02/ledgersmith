@@ -1,4 +1,4 @@
-# Ledgersmith
+# Ledgersmith: Excel models for business decisions
 
 Working models for everyday business decisions: Excel workbooks that update when you change an assumption, and project schedules with costs.
 
