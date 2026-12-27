@@ -2,6 +2,10 @@
 
 Working models for everyday business decisions: Excel workbooks that update when you change an assumption, and project schedules with costs.
 
+## Open them
+
+The workbooks open in Excel or LibreOffice. Change an input and the results recalculate.
+
 ## Rebalance an assembly line
 
 `assembly-line/line-balancing.xlsx`
@@ -20,6 +24,8 @@ The same two months of trading, reported two ways, with the difference reconcile
 |---|---|---|
 | April | £162,000 | £169,280 |
 | May | £226,300 | £225,620 |
+
+![The summary sheet of the workbook](costing/summary-sheet.png)
 
 The figures are for a fictional company.
 
@@ -75,3 +81,7 @@ The £62 million build cost is spread over 25 years at 8%. Tax, grid connection,
 | `six-storey-building.xml` | 155 | 20 April 2027 | 5,805,828 |
 
 Each lists tasks, the links between them, people and materials. Open them in Microsoft Project with **File > Open**. They are planning exercises, and the costs are rough: check each one before reusing it.
+
+## Limits
+
+These are teaching and planning models. Most inputs are assumptions, not measurements, so replace them with your own before making a real decision.
